@@ -15,17 +15,17 @@ The initial release of GC3 was intended to be comparable to GC2. In almost every
 ### Version 0.2: ✅
 This version added the ability to delete classes, one of v0.1's missing features from GC2. It also added the ability to edit classes after they have been saved to file.
 
-### Version 0.3: ☑️ (in progress)
+### Version 0.3: ✅
 This version will add the ability to save assignments to the disk, so you will not have to retype them in every time you launch GC3. They will use the ".gcax" (.xml) format to save assignments.
 
-### Version 0.4: ❌
+### Version 0.4: ☑️ (in progress)
 This version will add curves and dropped assignments. It is expected to be released in late May - early June.
 
 ### Version 0.5: ❌
 This version will at least improve the advanced assignments window.
 
 ### Version 0.6: ❌
-This version will add a roust settings window or toolbar.
+This version will add a robust settings window or toolbar.
 
 ### Version 0.7: ❌
 This version will add a tool to help determine exactly how many points you need to pass.
