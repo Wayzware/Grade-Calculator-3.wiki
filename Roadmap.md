@@ -19,10 +19,10 @@ This version added the ability to delete classes, one of v0.1's missing features
 This version will add the ability to save assignments to the disk, so you will not have to retype them in every time you launch GC3. They will use the ".gcax" (.xml) format to save assignments.
 
 ### Version 0.4: 🚧 (in progress)
-This version will add curves and dropped assignments. It is expected to be released in late May - early June.
+This version will add curves and dropped assignments. It is expected to be released in early June.
 
 ### Version 0.5: ❌
-This version will at least improve the advanced assignments window.
+This version will add a "what do I need" feature.
 
 ### Version 0.6: ❌
 This version will add a robust settings window or toolbar.
