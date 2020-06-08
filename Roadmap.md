@@ -10,7 +10,7 @@ While the latest versions of GC1 and GC2 still function fine today, by 2020, it 
 
 
 ### Version 0.1: ✅
-The initial release of GC3 was intended to be comparable to GC2. In almost every way, GC3 had the same functionality as GC2, except had the ability to have a near unlimited amount of assignment categories. Under the hood, GC2 was rewritten in C#, and uses the ".gcdx" (.xml) format for saving instead of using an ordered list of lines in a text file with ".gcd" (.txt).
+The initial release of GC3 was intended to be comparable to GC2. In almost every way, GC3 had the same functionality as GC2, except had the ability to have a near unlimited amount of assignment categories. Under the hood, GC2 was rewritten in C#, and uses the ".gcdx" (xml) format for saving instead of using an ordered list of lines in a text file with ".gcd" (txt).
 
 ### Version 0.2: ✅
 This version added the ability to delete classes, one of v0.1's missing features from GC2. It also added the ability to edit classes after they have been saved to file.
@@ -18,8 +18,8 @@ This version added the ability to delete classes, one of v0.1's missing features
 ### Version 0.3: ✅
 This version added the ability to save assignments to the disk, so you will not have to retype them in every time you launch GC3. GC3 uses the ".gcax" (.xml) format to save assignments.
 
-### Version 0.4: 🚧 (in progress)
-This version will add curves and dropped assignments. It is expected to be released in early June.
+### Version 0.4: ✅
+This version added the ability to apply curves and drop assignments. GC3 uses the ".gccx" (xml) format to save curves.
 
 ### Version 0.5: ❌
 This version will add a "what do I need" feature.
