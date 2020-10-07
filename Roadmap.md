@@ -35,3 +35,7 @@ The UI will be improved for this version.
 
 ### Version 1.0: ❌
 This version will not be released until I feel that all the features have been added and are of a high quality and high level of usefulness. 
+
+
+### Update October 2020
+Grade Calculator 3 production has been put on hold temporarily, probably to resume in mid-2021.
