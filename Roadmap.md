@@ -21,8 +21,8 @@ This version added the ability to save assignments to the disk, so you will not 
 ### Version 0.4: ✅
 This version added the ability to apply curves and drop assignments. GC3 uses the ".gccx" (xml) format to save curves.
 
-### Version 0.5: ❌
-This version will add a "what do I need" feature.
+### Version 0.5: ✅
+This version added the ability to automatically sync your classes, assignments, grading scales, and curves with Canvas
 
 ### Version 0.6: ❌
 This version will add a robust settings window or toolbar.
